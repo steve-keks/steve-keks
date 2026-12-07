@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="190" viewBox="0 0 580 190" fill="none">
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}.mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}
+.glow{animation:g 6s ease-in-out infinite alternate}
+@keyframes g{from{transform:translate(0,0)}to{transform:translate(-60px,30px)}}
+</style>
+<defs>
+  <clipPath id="c"><rect width="580" height="190" rx="18"/></clipPath>
+  <filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <linearGradient id="e" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity=".8"/>
+    <stop offset=".6" stop-color="#ffffff" stop-opacity=".08"/>
+    <stop offset="1" stop-color="#22d3ee" stop-opacity=".6"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#c)">
+  <rect width="580" height="190" fill="#0a0e1a"/>
+  <g filter="url(#b)" class="glow">
+    <circle cx="540" cy="10" r="90" fill="#8b5cf6" opacity=".45"/>
+    <circle cx="440" cy="-20" r="60" fill="#22d3ee" opacity=".35"/>
+  </g>
+  <rect x="28" y="30" width="28" height="28" rx="8" fill="#8b5cf6" fill-opacity=".18" stroke="#8b5cf6" stroke-opacity=".5"/>
+  <path d="M36 44l5 -5 M36 44l5 5 M48 39v10" stroke="#e9e5ff" stroke-width="2" stroke-linecap="round"/>
+  <text class="sans" x="68" y="52" font-size="24" font-weight="700" fill="#f1f3ff" letter-spacing="-.5">Python Custom Agent</text>
+  <text class="mono" x="552" y="50" font-size="13" fill="#7d86a8" text-anchor="end">steve-keks/openai_agent ↗</text>
+  <text class="sans" y="92" font-size="15.5" fill="#9aa4c7"><tspan x="28" dy="0">Exploring how to build an OpenAI agent purely in</tspan><tspan x="28" dy="22">Python, presented step by step in a notebook.</tspan></text>
+  <rect x="28" y="140" width="94" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".1"/><text class="mono" x="75" y="157.5" font-size="12" fill="#b4bcd9" text-anchor="middle">OpenAI API</text><rect x="130.0" y="140" width="64" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".1"/><text class="mono" x="162" y="157.5" font-size="12" fill="#b4bcd9" text-anchor="middle">Python</text><rect x="201.6" y="140" width="140" height="26" rx="13" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".1"/><text class="mono" x="271" y="157.5" font-size="12" fill="#b4bcd9" text-anchor="middle">Jupyter Notebook</text>
+  <circle cx="406.8" cy="153" r="6" fill="#DA5B0B"/>
+  <text class="sans" x="552" y="158" font-size="14" fill="#9aa4c7" text-anchor="end">Jupyter Notebook</text>
+</g>
+<rect x=".75" y=".75" width="578.5" height="188.5" rx="17.25" stroke="url(#e)" stroke-width="1.5"/>
+</svg>

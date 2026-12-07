@@ -1,9 +1,17 @@
-# Hi, I'm Stephan 👋
+<p align="center">
+  <img src="assets/hero.svg" alt="Hi, I'm Stephan 👋 — GenAI Architect and Data Engineer" width="100%" />
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/stephan-voelkl"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8b5cf6" alt="LinkedIn" /></a>
+</p>
 
-## About Me 🚀
+<img src="assets/divider.svg" width="100%" alt="" />
 
-I'm a passionate GenAI Architect and Data Engineer who loves to build AI and keey AI busy. My journey in tech has taken me through various domains including neural network development, data science, data engineering and cloud architecture (AWS and Azure mainly).
+## 🚀 About Me
+
+> I'm a passionate **GenAI Architect** and **Data Engineer** who loves to build AI and keep AI busy.
+> My journey in tech has taken me through various domains including **neural network development**, **data science**, **data engineering** and **cloud architecture** (AWS and Azure mainly).
 
 ```mermaid
 mindmap
@@ -32,94 +40,34 @@ mindmap
       A bit of GCP
 ```
 
-## My Tech Stack 💻
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-      </a>
-      <br>Python
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
-      </a>
-      <br>AWS
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original-wordmark.svg" />
-       </a>
-      <br>Spark
-    </td> 
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original-wordmark.svg" />
-       </a>
-      <br>Azure
-    </td> 
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-      </a>
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />  
-      </a>
-      <br>GitHub
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" />
-      </a>
-      <br>Keras
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="48" height="48" />
-      </a>
-      <br>Git
-    </td>
-    <td align="center" width="96">
-      <a href="#">
-        <img width="48" height="48" />
-      </a>
-      <br>and more ...
-    </td>
-  </tr>
-</table>
+## 💻 My Tech Stack
 
-<br>
+<p align="center">
+  <img src="assets/tech-stack.svg" alt="Python · AWS · Spark · Azure · Docker · GitHub · Keras · Git · and more" width="100%" />
+</p>
 
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## Current Project 🔨
+## 🔨 Current Project
 
-<table>
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3 align="center">Python Custom Agent</h3>
-      <div align="center">
-        <a href="[https://github.com/steve-keks/openai_agent](https://github.com/steve-keks/openai_agent)">
-        </a>
-        <p>
-          <a href="[https://github.com/steve-keks/openai_agent](https://github.com/steve-keks/openai_agent)">
-            <img src="https://img.shields.io/badge/Code-View%20on%20GitHub-blue?style=for-the-badge&logo=github" alt="View on GitHub" />
-          </a>
-        </p>
-        <p><strong>Tech Stack:</strong> Openai API, Python, Jupyter Notebook</p>
-      </div>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/steve-keks/openai_agent">
+    <img src="assets/card-openai-agent.svg" alt="Python Custom Agent — OpenAI API, Python, Jupyter Notebook" width="600" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/steve-keks/openai_agent"><img src="https://img.shields.io/badge/Code-View%20on%20GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=white&labelColor=22d3ee" alt="View on GitHub" /></a>
+</p>
+<p align="center"><b>Tech Stack:</b> OpenAI API, Python, Jupyter Notebook</p>
 
-<br>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## Let's Connect 🤝
+## 🤝 Let's Connect
 
 I'm always interested in collaborating on interesting projects or just chatting about tech. Feel free to reach out!
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/stephan-voelkl)
+<p>
+  <a href="https://www.linkedin.com/in/stephan-voelkl"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8b5cf6" alt="LinkedIn" /></a>
+</p>
