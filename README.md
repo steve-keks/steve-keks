@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Hi, I'm Stephan 👋 — GenAI Architect and Data Engineer" width="100%" />
+  <img src="assets/hero.svg" alt="Hi, I'm Stephan 👋 — AI (Platform) Architect and Data Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -10,35 +10,12 @@
 
 ## 🚀 About Me
 
-> I'm a passionate **GenAI Architect** and **Data Engineer** who loves to build AI and keep AI busy.
+> I'm a passionate **AI (Platform) Architect** and **Data Engineer** who loves to build AI and keep AI busy.
 > My journey in tech has taken me through various domains including **neural network development**, **data science**, **data engineering** and **cloud architecture** (AWS and Azure mainly).
 
-```mermaid
-mindmap
-  root((What I did))
-    Data Engineering
-      Pyspark
-      Workflow Orchestration
-      GraphDBs
-    Data Science
-      Machine Learning
-      Neural Networks
-      Data Visualization
-      Dashboarding
-    GenAI
-      LLMs
-      Finetuning
-      Prompt Optimization
-    DevOps
-      IaC (CDK, terraform)
-      Docker
-      Gitlab Pipelines
-      Github Actions
-    Cloud
-      AWS
-      Azure
-      A bit of GCP
-```
+<p align="center">
+  <img src="assets/mindmap.svg" alt="What I did: Data Engineering (Pyspark, Workflow Orchestration, GraphDBs) · Data Science (Machine Learning, Neural Networks, Data Visualization, Dashboarding) · GenAI (LLMs, Finetuning, Prompt Optimization) · DevOps (IaC (CDK, terraform), Docker, Gitlab Pipelines, Github Actions) · Cloud (AWS, Azure, A bit of GCP)" width="100%" />
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -50,17 +27,12 @@ mindmap
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## 🔨 Current Project
+## 🔨 Current Projects
 
 <p align="center">
-  <a href="https://github.com/steve-keks/openai_agent">
-    <img src="assets/card-openai-agent.svg" alt="Python Custom Agent — OpenAI API, Python, Jupyter Notebook" width="600" />
-  </a>
+  <a href="https://github.com/steve-keks/expense-analyzer"><img src="assets/card-cost-analyzer.svg" alt="Cost Analyzer — local-only personal finance app" width="49%" /></a>
+  <a href="https://github.com/steve-keks/stage"><img src="assets/card-stage.svg" alt="Stage — offline-first sheet music reader" width="49%" /></a>
 </p>
-<p align="center">
-  <a href="https://github.com/steve-keks/openai_agent"><img src="https://img.shields.io/badge/Code-View%20on%20GitHub-0a0e1a?style=for-the-badge&logo=github&logoColor=white&labelColor=22d3ee" alt="View on GitHub" /></a>
-</p>
-<p align="center"><b>Tech Stack:</b> OpenAI API, Python, Jupyter Notebook</p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

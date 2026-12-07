@@ -56,7 +56,7 @@
 
   <text class="mono" x="72" y="104" font-size="18" fill="#7d86a8"><tspan fill="#22d3ee">❯</tspan> whoami</text>
   <text class="sans" x="68" y="182" font-size="76" font-weight="800" letter-spacing="-2.5" fill="url(#name)">Hi, I'm Stephan</text>
-  <text class="sans" x="72" y="222" font-size="22" font-weight="500" fill="#9aa4c7">GenAI Architect  ·  Data Engineer</text>
+  <text class="sans" x="72" y="222" font-size="22" font-weight="500" fill="#9aa4c7">AI (Platform) Architect  ·  Data Engineer</text>
 
   <text class="mono" x="44" y="268" font-size="22" fill="#a78bfa">→</text>
   <text class="role r0" x="72" y="268">loves to build AI and keep AI busy</text>
