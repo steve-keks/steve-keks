@@ -14,7 +14,7 @@
 > My journey in tech has taken me through various domains including **neural network development**, **data science**, **data engineering** and **cloud architecture** (AWS and Azure mainly).
 
 <p align="center">
-  <img src="assets/mindmap.svg" alt="What I did: Data Engineering (Pyspark, Workflow Orchestration, GraphDBs) · Data Science (Machine Learning, Neural Networks, Data Visualization, Dashboarding) · GenAI (LLMs, Finetuning, Prompt Optimization) · DevOps (IaC (CDK, terraform), Docker, Gitlab Pipelines, Github Actions) · Cloud (AWS, Azure, A bit of GCP)" width="100%" />
+  <img src="assets/mindmap.svg" alt="What I did: Data Engineering (Pyspark, Workflow Orchestration, GraphDBs) · Data Science (Machine Learning, Neural Networks, Data Visualization, Dashboarding) · GenAI (LLMs, Finetuning, Prompt Optimization, Harness Engineering, AI Platform Design) · DevOps (IaC (CDK, terraform), Docker, Gitlab Pipelines, Github Actions) · Cloud (Cloud Architecture, AWS, Azure, A bit of GCP)" width="100%" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
