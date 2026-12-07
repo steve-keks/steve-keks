@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/stephan-voelkl"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8b5cf6" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/stephan-voelkl"><img src="assets/linkedin.svg" alt="Let's talk on LinkedIn" height="44" /></a>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
@@ -40,8 +40,15 @@ I design AI platforms: the infrastructure, guardrails and tooling that let teams
 
 ## 🤝 Let's Connect
 
-I'm always interested in collaborating on interesting projects or just chatting about tech. Feel free to reach out!
+I'm always interested in collaborating on interesting projects or just chatting about tech. **Ask me about:**
+
+- 🏗️ AI platform architecture on AWS or Azure
+- 🤖 Building with agent SDKs at scale
+- 💻 Running LLMs locally
+- 💶 Flat-rate pricing for unlimited token usage
+
+Pick a topic and send me a message:
 
 <p>
-  <a href="https://www.linkedin.com/in/stephan-voelkl"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0e1a?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=8b5cf6" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/stephan-voelkl"><img src="assets/linkedin.svg" alt="Let's talk on LinkedIn" height="52" /></a>
 </p>
