@@ -22,7 +22,7 @@
 ## 💻 My Tech Stack
 
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Python · AWS · Spark · Azure · Docker · GitHub · Keras · Git · and more" width="100%" />
+  <img src="assets/tech-stack.svg" alt="Python · TypeScript · AWS · Azure · CDK · Terraform · Spark · Docker · Keras · GitHub · GitLab · Git · and more" width="80%" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
