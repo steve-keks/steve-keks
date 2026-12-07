@@ -10,8 +10,10 @@
 
 ## 🚀 About Me
 
-> I'm a passionate **AI (Platform) Architect** and **Data Engineer** who loves to build AI and keep AI busy.
-> My journey in tech has taken me through various domains including **neural network development**, **data science**, **data engineering** and **cloud architecture** (AWS and Azure mainly).
+I design AI platforms: the infrastructure, guardrails and tooling that let teams take LLM features from prototype to production on **AWS** and **Azure**. Before GenAI, I built data pipelines, trained neural networks and shipped dashboards, so I care as much about the data underneath as the models and agents on top.
+
+🔭 **Currently:** architecting an enterprise AI platform · building local-first tools in my spare time<br>
+🌱 **Learning in 2026:** harness engineering for coding agents · unifying agent traces with OpenTelemetry
 
 <p align="center">
   <img src="assets/mindmap.svg" alt="What I did: Data Engineering (Pyspark, Workflow Orchestration, GraphDBs) · Data Science (Machine Learning, Neural Networks, Data Visualization, Dashboarding) · GenAI (LLMs, Finetuning, Prompt Optimization, Harness Engineering, AI Platform Design) · DevOps (IaC (CDK, terraform), Docker, Gitlab Pipelines, Github Actions) · Cloud (Cloud Architecture, AWS, Azure, A bit of GCP)" width="100%" />
